@@ -1,0 +1,11 @@
+{
+  "id": "uncertainty-calc",
+  "name": "Uncertainty Calculator",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Spreadsheet-style calculator that propagates measurement uncertainty: input forms, significant figures, expanded uncertainty, uncertainty budgets, and Monte Carlo, following the GUM and its Supplement 1.",
+  "author": "Masoud Masoumi",
+  "authorUrl": "https://masoudmim.github.io/",
+  "isDesktopOnly": false,
+  "fundingUrl": "https://masoudmim.github.io/"
+}

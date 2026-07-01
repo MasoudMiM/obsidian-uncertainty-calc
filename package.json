@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-uncertainty-calc",
+  "version": "0.1.0",
+  "description": "Uncertainty-propagating calculator for Obsidian.",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "uncertainty",
+    "metrology",
+    "GUM"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "0.21.5",
+    "obsidian": "1.5.7-1",
+    "typescript": "5.4.5",
+    "@codemirror/view": "^6.26.0",
+    "@codemirror/state": "^6.4.0",
+    "@codemirror/language": "^6.10.0"
+  }
+}
